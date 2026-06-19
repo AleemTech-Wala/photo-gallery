@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photo-Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="gallery-wrapper">
+      <!-- Gallery Header -->
+      <div class="gallery-header">
+        <h1>📸 Asymmetric Gallery</h1>
+        <p>Beautiful grid layout with dynamic spanning</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Nature</button>
+        <button class="filter-btn">Architecture</button>
+        <button class="filter-btn">People</button>
+        <button class="filter-btn">Animals</button>
+      </div>
+
+      <!-- Gallery Content -->
+      <div class="gallery">
+        <!-- image1 : normal (1x1) -->
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop"
+            alt="Mountain Landscape"
+          />
+          <div class="image-info">
+            <div class="image-title">Mountain Peek</div>
+            <div class="image-category">Nature</div>
+          </div>
+        </div>
+
+        <!-- Image 2: Wide (2 columns) -->
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=1200&h=400&fit=crop"
+            alt="City Skyline"
+          />
+          <div class="image-info">
+            <div class="image-title">Urban Sunset</div>
+            <div class="image-category">Architecture</div>
+          </div>
+        </div>
+
+        <!-- Image 3: Normal (1x1) -->
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&h=400&fit=crop"
+            alt="Portrait"
+          />
+          <div class="image-info">
+            <div class="image-title">Portrait</div>
+            <div class="image-category">People</div>
+          </div>
+        </div>
+
+        <!-- Image 4: Tall (2 rows) -->
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1511884642898-4c92249e20b6?w=600&h=800&fit=crop"
+            alt="Waterfall"
+          />
+          <div class="image-info">
+            <div class="image-title">Waterfall Flow</div>
+            <div class="image-category">Nature</div>
+          </div>
+        </div>
+
+        <!-- Image 5: Normal (1x1) -->
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=600&h=400&fit=crop"
+            alt="Cat"
+          />
+          <div class="image-info">
+            <div class="image-title">Curious Cat</div>
+            <div class="image-category">Animals</div>
+          </div>
+        </div>
+
+        <!-- Image 6: Normal (1x1) -->
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=600&h=400&fit=crop"
+            alt="Beach"
+          />
+          <div class="image-info">
+            <div class="image-title">Beach Sunset</div>
+            <div class="image-category">Nature</div>
+          </div>
+        </div>
+
+        <!-- Image 7: Wide (2 columns) -->
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1477346611705-65d1883cee1e?w=1200&h=400&fit=crop"
+            alt="Mountains"
+          />
+          <div class="image-info">
+            <div class="image-title">Mountain Range</div>
+            <div class="image-category">Nature</div>
+          </div>
+        </div>
+
+        <!-- Image 8: Tall (2 rows) -->
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=800&fit=crop"
+            alt="Building"
+          />
+          <div class="image-info">
+            <div class="image-title">Modern Tower</div>
+            <div class="image-category">Architecture</div>
+          </div>
+        </div>
+
+        <!-- Image 9: Normal (1x1) -->
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=600&h=400&fit=crop"
+            alt="Forest"
+          />
+          <div class="image-info">
+            <div class="image-title">Forest Path</div>
+            <div class="image-category">Nature</div>
+          </div>
+        </div>
+
+        <!-- Image 10: Normal (1x1) -->
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=600&h=400&fit=crop"
+            alt="Dog"
+          />
+          <div class="image-info">
+            <div class="image-title">Happy Dog</div>
+            <div class="image-category">Animals</div>
+          </div>
+        </div>
+
+        <!-- Image 11: Wide (2 columns) -->
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&h=400&fit=crop"
+            alt="Night Sky"
+          />
+          <div class="image-info">
+            <div class="image-title">Starry Night</div>
+            <div class="image-category">Nature</div>
+          </div>
+        </div>
+
+        <!-- Image 12: Normal (1x1) -->
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop"
+            alt="Beach"
+          />
+          <div class="image-info">
+            <div class="image-title">Tropical Beach</div>
+            <div class="image-category">Nature</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <script>
+        // Filter Buttons Functionality (Basic)
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active to clicked
+                button.classList.add('active');
+                
+                // Filter logic would go here
+                console.log('Filter:', button.textContent);
+            });
+        });
+    </script>
+  </body>
+</html>
